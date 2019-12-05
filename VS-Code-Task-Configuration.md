@@ -11,7 +11,7 @@ Created this wiki doc to show how you can use this (and I use this myself) to ru
 ## Create the Task
 
 - Click **Terminal > Configure Tasks**
-- Hit enter then select Other Task, VS Code will create a .vscode diretory and populate it with a basic tasks.json
+- Hit enter then select Other Task, VS Code will create a .vscode directory and populate it with a basic tasks.json
 - Replace the content of your tasks.json with the below:
 
 ```json
